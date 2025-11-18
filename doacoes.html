@@ -53,4 +53,16 @@
 
         alert(mensagem);
     });
+    // ...
+    then(response => {
+        if (!response.ok) {
+            
+        }
+        return response.json(); 
+    })
+    .then(data => {
+        alert(`🎉 Doação de R$ ${dadosDoacao.valor.toFixed(2)} concluída com sucesso! ID: ${data.id}`);
+        document.getElementById("formDoacao").reset();
+    })
+// ...
 </script>
